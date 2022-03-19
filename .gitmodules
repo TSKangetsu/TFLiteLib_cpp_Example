@@ -1,0 +1,6 @@
+[submodule "src/thridparty/tensorflow"]
+	path = src/thridparty/tensorflow
+	url = https://github.com/tensorflow/tensorflow
+[submodule "src/thirdparty/tensorflow"]
+	path = src/thirdparty/tensorflow
+	url = https://github.com/tensorflow/tensorflow
